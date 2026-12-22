@@ -1,0 +1,4 @@
+venv/
+.env
+ollama.log
+__pycache__/
